@@ -1,0 +1,3 @@
+Reference, 12345, The Great Novel, 3, 0, true
+Reference, 12346, The Worst Novel, 1, 5, true
+Fiction, 12347, Java For Dummies, Javatar, 1
